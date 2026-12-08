@@ -1,4 +1,9 @@
 <Solution>
+  <Folder Name="/docker/">
+    <File Path=".env" />
+    <File Path=".env.example" />
+    <File Path="docker-compose.yml" />
+  </Folder>
   <Folder Name="/docs/">
     <File Path="README.md" />
   </Folder>
@@ -8,5 +13,8 @@
   <Folder Name="/git/">
     <File Path=".gitattributes" />
     <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/sql/">
+    <File Path="sql/01-init.sql" />
   </Folder>
 </Solution>
